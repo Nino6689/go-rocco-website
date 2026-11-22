@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Welcome to the Pack! | Go Rocco</title>
+    <title>You're subscribed | Go Rocco</title>
     <meta
       name="description"
       content="You're officially part of the Go Rocco community. Thanks for joining us on this journey to make dog walks safer for everyone."
@@ -157,9 +157,24 @@
         <li><a href="providers.html">For Providers</a></li>
         <li><a href="pricing.html">Pricing</a></li>
         <li><a href="about.html">Our Story</a></li>
+        <li><a href="blog.html">Blog</a></li>
       </ul>
       <a href="index.html#download" class="nav-cta">Get the app</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#features" class="mobile-nav-link">Features</a>
+      <a href="pricing.html" class="mobile-nav-link">Pricing</a>
+      <a href="about.html" class="mobile-nav-link">Our Story</a>
+      <a href="providers.html" class="mobile-nav-link">For Providers</a>
+      <a href="blog.html" class="mobile-nav-link">Blog</a>
+      <a href="index.html#download" class="nav-cta mobile-nav-link">Get the app</a>
+    </div>
 
     <main id="main">
       <section class="thank-you-hero">
@@ -422,6 +437,25 @@
           trackConversion();
         }
       });
+    </script>
+    <script>
+      // Mobile Hamburger Menu
+      const hamburger = document.getElementById('hamburger')
+      const mobileMenu = document.getElementById('mobileMenu')
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active')
+        mobileMenu.classList.toggle('active')
+        hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active'))
+        document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : ''
+      })
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          hamburger.classList.remove('active')
+          mobileMenu.classList.remove('active')
+          hamburger.setAttribute('aria-expanded', 'false')
+          document.body.style.overflow = ''
+        })
+      })
     </script>
     <script src="/attribution.js"></script>
 </body>

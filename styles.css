@@ -2390,5 +2390,6 @@ footer {
   .legal-table th,
   .legal-table td {
     padding: 0.7rem;
+    overflow-wrap: anywhere;
   }
 }
