@@ -8,7 +8,7 @@ site with an Alpha Pack subscription; none of that is true any more._
 The static marketing site for **go-rocco.com**. Two audiences, two products:
 
 1. **Dog owners** — the Go Rocco app (iOS, Android, web at app.go-rocco.com, Apple Watch).
-   **Free since 9 September 2026: no subscription, no adverts.** The only optional purchase is a
+   **Free since 9 September 2026: no subscription.** Never write "no adverts": the shop has labelled "Partner picks" (affiliate ads) since December 2026. The only optional purchase is a
    lost-pet alert boost.
 2. **Dog businesses** — **Go Rocco Business** at provider.go-rocco.com (booking pages at
    book.go-rocco.com): free calendar, client book, booking page, invoices with a pay link, care

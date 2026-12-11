@@ -11,7 +11,7 @@ _Last refreshed: 18 September 2026._
 
 | Fact | Value |
 |---|---|
-| The app | **Free for dog owners since 9 Sep 2026.** No subscription, no adverts. Alpha Pack is retired. |
+| The app | **Free for dog owners since 9 Sep 2026.** No subscription. No banner, pop-up or video ads: the only ads are the labelled "Partner picks" (Awin affiliate products) in the shop, from the app release after 8.0.5. Alpha Pack is retired. |
 | Optional purchases for owners | A lost-pet alert **boost** only (the alert itself is free). Ask Rocco has a daily allowance, not a paywall. |
 | Go Rocco Business | Free core (unlimited bookings, clients, invoices, booking page, care records, books, tax-ready pack). **Pro £15/month or £144/year.** No trial. |
 | Provider fees | **0% on own clients, forever.** Introduced clients: 15% on first bookings for 90 days / 10 bookings, capped at £50 per client; 12% after 100 completed bookings, 10% after 500 (`platformFees.ts` `TIERS`). |
