@@ -1286,6 +1286,8 @@ nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 2rem;
+  /* .two-col sets align-items: start; here the rules under each row must line up */
+  align-items: stretch;
 }
 
 .pricing-note {
@@ -1732,6 +1734,15 @@ footer {
 .newsletter-section p {
   color: var(--on-dark-soft);
   margin-bottom: 1.75rem;
+}
+
+/* The consent wording sits on the dark band: it must not inherit the page ink */
+.newsletter-consent {
+  color: var(--on-dark-soft);
+}
+
+.newsletter-consent a {
+  color: #fff;
 }
 
 .newsletter-form {

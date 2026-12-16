@@ -37,7 +37,8 @@
   var playUrl = PLAY_STORE + '&referrer=' + encodeURIComponent(referrer);
 
   function rewrite() {
-    document.querySelectorAll('a[href*="apps.apple.com/gb/app/go-rocco"]').forEach(function (link) {
+    // The full path with the app's id: "go-rocco" alone also matches the Go Rocco Business app's links.
+    document.querySelectorAll('a[href*="apps.apple.com/gb/app/go-rocco/id6753819069"]').forEach(function (link) {
       link.href = appStoreUrl;
     });
     document.querySelectorAll('a[href*="play.google.com/store/apps/details?id=com.gorocco.v6"]').forEach(function (link) {

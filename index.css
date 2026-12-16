@@ -826,6 +826,30 @@ footer {
   grid-template-columns: repeat(4, 1fr);
 }
 
+/* A last row that is one card short: the cards in it share the full width,
+   so the grid never ends on an empty cell. Desktop only; see the 1024px rules. */
+@media (min-width: 1025px) {
+  .cards.c3.end-2 {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .cards.c3.end-2 > .card {
+    grid-column: span 2;
+  }
+  .cards.c3.end-2 > .card:nth-last-child(-n + 2) {
+    grid-column: span 3;
+  }
+  .cards.c4.end-3 {
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .cards.c4.end-3 > .card {
+    grid-column: span 3;
+  }
+  .cards.c4.end-3 > .card:nth-last-child(-n + 3) {
+    grid-column: span 4;
+  }
+}
+
+
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -1251,6 +1275,11 @@ footer {
   }
   .cards.c3 {
     grid-template-columns: repeat(2, 1fr);
+  }
+  /* Two columns and an odd number of cards: the last one takes the row */
+  .cards.end-2 > .card:last-child,
+  .cards.end-3 > .card:last-child {
+    grid-column: 1 / -1;
   }
   .problem-layout,
   .safety-layout {
