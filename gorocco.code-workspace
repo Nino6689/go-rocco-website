@@ -6,13 +6,23 @@
     }
   ],
   "settings": {
+    // Title bar says what this workspace covers (workspace-launcher/workspaces.json).
+    "window.title": "${dirty}${activeEditorShort}${separator}Go Rocco website · Go Rocco marketing website",
 // Workbench Colors
     "workbench.colorCustomizations": {
       "activityBar.background": "#7BCBEB",
       "activityBar.foreground": "#1a1a2e",
       "activityBar.activeBorder": "#1a1a2e",
+      "activityBar.inactiveForeground": "#1A1A1A99",
+      "activityBarBadge.background": "#1F5F7A",
+      "activityBarBadge.foreground": "#FFFFFF",
+      "sideBar.border": "#7BCBEB",
       "statusBar.background": "#7BCBEB",
       "statusBar.foreground": "#1a1a2e",
+      "titleBar.activeBackground": "#1F5F7A",
+      "titleBar.activeForeground": "#FFFFFF",
+      "titleBar.inactiveBackground": "#1F5F7ACC",
+      "titleBar.inactiveForeground": "#FFFFFF99",
       "statusBar.debuggingBackground": "#5BB8E0",
       "statusBar.noFolderBackground": "#7BCBEB"
     },
@@ -50,9 +60,6 @@
     },
 
     // Live Server Settings
-    "liveServer.settings.donotShowInfoMsg": true,
-    "liveServer.settings.port": 5500,
-    "liveServer.settings.root": "/",
 
     // Git Settings
     "git.enableSmartCommit": true,
@@ -63,17 +70,11 @@
   },
   "extensions": {
     "recommendations": [
-      "ritwickdey.liveserver",
       "esbenp.prettier-vscode",
-      "formulahendry.auto-rename-tag",
-      "formulahendry.auto-close-tag",
       "ecmel.vscode-html-css",
       "bradlc.vscode-tailwindcss",
       "naumovs.color-highlight",
       "kisstkondoros.vscode-gutter-preview",
-      "vincaslt.highlight-matching-tag",
-      "github.copilot",
-      "github.copilot-chat"
     ]
   },
   "tasks": {
