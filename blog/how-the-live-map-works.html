@@ -82,8 +82,8 @@
           },
           {
             "@type": "HowToStep",
-            "name": "Plan your route based on what you see",
-            "text": "If you have a reactive dog and the park is busy with off-lead dogs, choose a quieter route before you get close."
+            "name": "Choose your path based on what you see",
+            "text": "When another Go Rocco walker is within 50 metres, you can see their dog's temperament and decide whether to say hello or give them space."
           },
           {
             "@type": "HowToStep",
@@ -170,7 +170,7 @@
             <li><a href="#approximate-zones-not-pinpoints">Approximate zones, not pinpoints</a></li>
             <li><a href="#how-gps-tracking-works-during-a-walk">How GPS tracking works during a walk</a></li>
             <li><a href="#how-temperament-colours-work-on-the-map">How temperament colours work on the map</a></li>
-            <li><a href="#planning-safer-routes">Planning safer routes</a></li>
+            <li><a href="#planning-safer-routes">Choosing your path as you walk</a></li>
             <li><a href="#what-happens-to-your-data">What happens to your data</a></li>
             <li><a href="#the-technology-behind-the-scenes">The technology behind the scenes</a></li>
             <li><a href="#why-we-didnt-just-use-an-existing-map-platform">Why we didn't just use an existing map platform</a></li>
@@ -231,13 +231,13 @@
           <p>"The colour system isn't about labelling dogs. It's about giving owners a voice - a way to communicate their dog's needs before words are even necessary."</p>
         </blockquote>
 
-        <h2 id="planning-safer-routes">Planning safer routes</h2>
+        <h2 id="planning-safer-routes">Choosing your path as you walk</h2>
 
-        <p>One of the most powerful uses of the live map is route planning. Before you head out, you can glance at the map to see which areas have dogs currently walking. If you have a reactive dog and the park is busy with green-zone dogs, you might choose a quieter route. If your dog is sociable and you want them to have a good run-around, you can head towards an area with other friendly dogs.</p>
+        <p>The live map works while you are out on a walk of your own. When another Go Rocco walker comes within 50 metres, you see their dog's approximate zone and temperament. If your dog is reactive, that gives you a chance to cross over, turn back or take another path. If your dog is sociable, you know there is a friendly dog close by.</p>
 
-        <p>Over time, as more people use Go Rocco, the map builds up a picture of local walking patterns. You'll start to learn which areas are busy at which times, where off-lead dogs tend to congregate, and which routes are consistently quieter. This isn't data we display directly - it's something you'll naturally pick up from using the map regularly.</p>
+        <p>There are limits. The map only shows people who are using Go Rocco, and only when they are close to you. You can't check an area from home before you set off, and an empty map doesn't mean there are no dogs about, so keep looking around you as you normally would.</p>
 
-        <p>For owners of reactive or nervous dogs, this kind of awareness is genuinely life-changing. Instead of every walk being a source of anxiety, you can plan ahead and walk with confidence. <a href="https://www.thekennelclub.org.uk/" target="_blank" rel="noopener noreferrer">The Kennel Club</a> recommends planning walks in advance for reactive dogs, and Go Rocco's map makes that planning effortless.</p>
+        <p>For owners of reactive or nervous dogs, a little warning makes a real difference. <a href="https://www.thekennelclub.org.uk/" target="_blank" rel="noopener noreferrer">The Kennel Club</a> recommends planning walks in advance for reactive dogs, and Go Rocco adds a heads-up once you are out.</p>
 
         <h2 id="what-happens-to-your-data">What happens to your data</h2>
 
@@ -258,7 +258,7 @@
 
         <p>This all happens in near real-time - typically within a couple of seconds. The map updates as you walk, so the picture of nearby dogs stays current. When a dog leaves the area or their owner ends the walk, they fade from the map.</p>
 
-        <p>The key architectural decision is that generalisation happens on your device, before data is transmitted. Your phone knows your exact location; our servers never do. This is a meaningful distinction - it means that even if our servers were compromised, precise location data simply wouldn't be there to steal.</p>
+        <p>The key decision is that the rounding happens on our servers, before anything reaches another walker. Your phone sends us your exact position, and we use it to work out who is near you and to record your walk. Other walkers on the live map only ever receive your approximate zone.</p>
 
         <div class="blog-post-cta">
           <h3>See the map in action</h3>
