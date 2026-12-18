@@ -121,7 +121,7 @@ video:focus-visible {
 }
 
 /* ---------- Navigation ---------- */
-nav {
+nav#navbar {
   position: fixed;
   top: 0;
   left: 0;
@@ -1168,7 +1168,7 @@ nav {
 
 .timeline-badge.current {
   background: #fdf0e4;
-  color: var(--amber-ink);
+  color: #a44c17;
 }
 
 .timeline-badge.upcoming {
@@ -2287,7 +2287,7 @@ footer {
   .hamburger {
     display: flex;
   }
-  nav > .nav-cta {
+  nav#navbar > .nav-cta {
     margin-left: auto;
   }
 }
@@ -2299,7 +2299,7 @@ footer {
   body {
     font-size: 1rem;
   }
-  nav > .nav-cta {
+  nav#navbar > .nav-cta {
     display: none;
   }
   .page-header {
