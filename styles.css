@@ -2280,7 +2280,8 @@ footer {
   }
 }
 
-@media (max-width: 900px) {
+/* Seven links and the button need this much room to stay on one line */
+@media (max-width: 1080px) {
   .nav-links {
     display: none;
   }

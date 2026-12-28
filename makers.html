@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sell what you make for dogs | Go Rocco for makers</title>
+    <meta name="description" content="Go Rocco's shop is for independent makers of dog things. Your own page, your story, no monthly fee and 15% only when something sells. Apply in about ten minutes." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://go-rocco.com/makers.html" />
+    <link rel="alternate" hreflang="en-GB" href="https://go-rocco.com/makers.html" />
+    <link rel="alternate" hreflang="x-default" href="https://go-rocco.com/makers.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://go-rocco.com/makers.html" />
+    <meta property="og:site_name" content="Go Rocco" />
+    <meta property="og:title" content="Sell what you make for dogs | Go Rocco for makers" />
+    <meta property="og:description" content="Go Rocco's shop is for independent makers of dog things. Your own page, your story, no monthly fee and 15% only when something sells. Apply in about ten minutes." />
+    <meta property="og:image" content="https://go-rocco.com/assets/videos/brand/owner-woodland-poster.jpg" />
+    <meta property="og:image:alt" content="A dog and owner on a woodland walk" />
+    <meta property="og:locale" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@goroccoapp" />
+    <meta name="twitter:title" content="Sell what you make for dogs | Go Rocco for makers" />
+    <meta name="twitter:description" content="Go Rocco's shop is for independent makers of dog things. Your own page, your story, no monthly fee and 15% only when something sells. Apply in about ten minutes." />
+    <meta name="twitter:image" content="https://go-rocco.com/assets/videos/brand/owner-woodland-poster.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://go-rocco.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "For Makers",
+            "item": "https://go-rocco.com/makers.html"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need a Stripe account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We open one with you when you set up payments. You'll need your bank details and about ten minutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell in more than one size or colour?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. When you add a product, say it comes in more than one size, then add each one with its own price and stock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know my shop is live?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your shop page has a checklist of anything still missing. When we switch you on you get an email, and your dashboard says so, with a link you can share."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you take commission on postage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The 15% is on the price of the item only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can apply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Independent makers of dog things in the UK or Europe who post to buyers in the UK."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When does the shop open to everyone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We're opening it with our founding makers first. Apply now and your shop can be ready for that day."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="alternate" type="application/rss+xml" title="Go Rocco Blog" href="https://go-rocco.com/feed.xml" />
+    <link rel="icon" type="image/png" href="gorocco-app-icon.png" />
+    <link rel="apple-touch-icon" href="gorocco-app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261228" />
+    <style>
+      .hero-media.still { background: var(--ink-deep) url('assets/videos/brand/owner-woodland-poster.jpg') center / cover no-repeat; }
+      .shots { display: flex; gap: 2.5rem; justify-content: center; flex-wrap: wrap; margin: 0; }
+      .shots figure { margin: 0; width: min(270px, 78vw); }
+      .shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(11, 18, 32, 0.12); }
+      .shots figcaption { margin-top: 0.9rem; font-size: 0.95rem; color: var(--ink-soft); text-align: center; }
+      .shot-and-steps { display: grid; grid-template-columns: 270px 1fr; gap: 3.5rem; align-items: center; }
+      @media (max-width: 760px) { .shot-and-steps { grid-template-columns: 1fr; justify-items: center; gap: 2rem; } }
+      .plain-steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
+      .plain-steps li { counter-increment: s; display: grid; grid-template-columns: 2.4rem 1fr; gap: 1rem; }
+      .plain-steps li::before { content: counter(s); width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--ink-deep); color: #fff; font-weight: 600; display: grid; place-items: center; }
+      .plain-steps strong { display: block; color: var(--ink); }
+      .plain-steps span { color: var(--ink-soft); }
+    </style>
+
+    <!-- Google Analytics 4 - Consent Mode (GDPR Compliant) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'wait_for_update': 500
+      });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XF5KB7S3WL"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-XF5KB7S3WL', { 'cookie_flags': 'SameSite=None;Secure' });
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav id="navbar">
+      <a href="index.html" class="logo">
+        <img src="assets/gorocco-logo.png" alt="" class="logo-img" width="28" height="28" /><span class="logo-word">Go Rocco</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="providers.html">For Providers</a></li>
+        <li><a href="makers.html">For Makers</a></li>
+        <li><a href="venues.html">For Venues</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <a href="https://provider.go-rocco.com/signup" class="nav-cta">Apply to sell</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#features" class="mobile-nav-link">Features</a>
+      <a href="providers.html" class="mobile-nav-link">For Providers</a>
+      <a href="makers.html" class="mobile-nav-link">For Makers</a>
+      <a href="venues.html" class="mobile-nav-link">For Venues</a>
+      <a href="pricing.html" class="mobile-nav-link">Pricing</a>
+      <a href="about.html" class="mobile-nav-link">Our Story</a>
+      <a href="blog.html" class="mobile-nav-link">Blog</a>
+      <a href="https://provider.go-rocco.com/signup" class="nav-cta mobile-nav-link">Apply to sell</a>
+    </div>
+
+    <main id="main">
+      <header class="page-header hero-media still">
+        <div class="hero-inner">
+          <span class="eyebrow">For makers</span>
+          <h1>You make lovely things for dogs. Meet the people who'll buy them.</h1>
+          <p>
+            Go Rocco's shop is for independent makers. One person at a kitchen table is as welcome as a small workshop.
+            Your brand gets its own page, with your story and where you make things.
+          </p>
+          <div class="hero-actions">
+            <a href="https://provider.go-rocco.com/signup" class="btn-white">Apply to sell on Go Rocco</a>
+            <a href="#how" class="btn-outline">How it works</a>
+          </div>
+          <p class="hero-note">About ten minutes · No listing fee · No monthly fee · We're signing our founding makers now</p>
+        </div>
+      </header>
+
+      <section class="section" id="your-shop">
+        <div class="section-intro">
+          <span class="section-label">Your shop</span>
+          <h2>Your story first, then the things you make.</h2>
+          <p>Dog owners see who made it, where, and how, right next to the price, the postage and when it will arrive.</p>
+        </div>
+        <div class="shots">
+            <figure>
+              <picture>
+                <source srcset="assets/screenshots/maker-shop.webp" type="image/webp" />
+                <img src="assets/screenshots/maker-shop.jpg" alt="A maker's page in the Go Rocco app: their name, their story and where they make things" loading="lazy" width="749" height="1628" />
+              </picture>
+              <figcaption>Your page: who you are and where you make things</figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source srcset="assets/screenshots/maker-product.webp" type="image/webp" />
+                <img src="assets/screenshots/maker-product.jpg" alt="A product page in the Go Rocco app: photos, price, delivery date, delivery cost, rating, Add to basket and Buy now" loading="lazy" width="749" height="1628" />
+              </picture>
+              <figcaption>Your product: delivery, cost and rating at the top</figcaption>
+            </figure>
+        </div>
+        <p class="credit">An example. Hound &amp; Hedge is made up to show you the layout.</p>
+      </section>
+
+      <section class="band">
+        <div class="section" id="how">
+          <div class="section-intro">
+            <span class="section-label">How it works</span>
+            <h2>Four steps from here to your first order.</h2>
+          </div>
+          <ol class="plain-steps">
+            <li><div><strong>Tell us what you make.</strong><span>Five short pages, about ten minutes. It saves as you go, so you can stop and come back.</span></div></li>
+            <li><div><strong>A person reads it.</strong><span>We decide within five working days and email you either way.</span></div></li>
+            <li><div><strong>Set up your shop.</strong><span>Add your products, your sizes, your postage and your bank details. A checklist shows what's still missing.</span></div></li>
+            <li><div><strong>We switch you on.</strong><span>You get an email with a link to your shop, ready to share.</span></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="terms">
+        <div class="section-intro">
+          <span class="section-label">What it costs, and what you'll need</span>
+          <h2>You only pay when something sells.</h2>
+        </div>
+        <div class="grid">
+            <div class="tile">
+              <h3>15% of the item price</h3>
+              <p>Never on delivery. No listing fee and no monthly fee. Card processing is charged at what it costs. A statement each month shows what sold and what you were paid.</p>
+            </div>
+            <div class="tile">
+              <h3>Paid when you post it</h3>
+              <p>Your payout is scheduled when you mark the order dispatched. You don't need a Stripe account first: we open one with you during set-up, and the money goes to your bank.</p>
+            </div>
+            <div class="tile">
+              <h3>What you'll need</h3>
+              <p>Your story and where your things are made, how long you take to post, your returns window (at least 14 days, as the law requires) and your product liability insurance certificate. Food and treats also need your feed business registration.</p>
+            </div>
+        </div>
+      </section>
+
+
+      <section class="section" id="faq">
+        <div class="section-intro">
+          <span class="section-label">Questions</span>
+          <h2>The ones makers ask us</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I need a Stripe account?</summary>
+            <p>No. We open one with you when you set up payments. You'll need your bank details and about ten minutes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I sell in more than one size or colour?</summary>
+            <p>Yes. When you add a product, say it comes in more than one size, then add each one with its own price and stock.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I know my shop is live?</summary>
+            <p>Your shop page has a checklist of anything still missing. When we switch you on you get an email, and your dashboard says so, with a link you can share.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you take commission on postage?</summary>
+            <p>No. The 15% is on the price of the item only.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Who can apply?</summary>
+            <p>Independent makers of dog things in the UK or Europe who post to buyers in the UK.</p>
+          </details>
+          <details class="faq-item">
+            <summary>When does the shop open to everyone?</summary>
+            <p>We're opening it with our founding makers first. Apply now and your shop can be ready for that day.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta-band" id="start">
+        <h2>Make something for dogs?</h2>
+        <p>Create a free account, then choose <strong>Apply to sell</strong> under Shop.</p>
+        <div class="hero-actions">
+          <a href="https://provider.go-rocco.com/signup" class="btn-white">Apply to sell on Go Rocco</a>
+        </div>
+        <p class="hero-note">Questions first? Email <a href="mailto:partners@go-rocco.com">partners@go-rocco.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo"><img src="assets/gorocco-logo.png" alt="" class="logo-img" width="28" height="28" /><span class="logo-word">Go Rocco</span></span>
+          <p>Making every walk safer, one dog at a time. Built by dog people, for dog people.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="providers.html">For Providers</a></li>
+            <li><a href="makers.html">For Makers</a></li>
+            <li><a href="venues.html">For Venues</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="/dash/">Go Rocco Dash, the game</a></li>
+            <li><a href="index.html#download">Download</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="press.html">Press Kit</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="data-policy.html">Data Policy</a></li>
+            <li><a href="cookies.html">Cookie Settings</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Go Rocco. All rights reserved. Made in the UK.</p>
+        <div class="social-links">
+          <a
+            href="https://www.facebook.com/share/1C2WnAfGX5/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+              /></svg
+          ></a>
+          <a
+            href="https://www.instagram.com/goroccoapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+              /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navbar = document.getElementById('navbar')
+      window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 50)
+      })
+
+      // Mobile Hamburger Menu
+      const hamburger = document.getElementById('hamburger')
+      const mobileMenu = document.getElementById('mobileMenu')
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active')
+        mobileMenu.classList.toggle('active')
+        hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active'))
+        document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : ''
+      })
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          hamburger.classList.remove('active')
+          mobileMenu.classList.remove('active')
+          hamburger.setAttribute('aria-expanded', 'false')
+          document.body.style.overflow = ''
+        })
+      })
+
+      // Track provider sign-up clicks
+      document.querySelectorAll('a[href^="https://provider.go-rocco.com"]').forEach((a) => {
+        a.addEventListener('click', () => {
+          if (typeof gtag === 'function') gtag('event', 'provider_signup_click', { event_label: a.textContent.trim() })
+        })
+      })
+    </script>
+    <!-- UK GDPR Cookie Consent Banner -->
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie consent" aria-describedby="cookieDescription">
+      <div class="cookie-content">
+        <p id="cookieDescription">
+          We use cookies to improve your experience and analyse site traffic.
+          <a href="cookies.html">Learn more</a>
+        </p>
+        <div class="cookie-buttons">
+          <button type="button" class="cookie-btn reject" onclick="rejectOptionalCookies()">Reject Optional</button>
+          <button type="button" class="cookie-btn settings" onclick="window.location.href='cookies.html'">Manage</button>
+          <button type="button" class="cookie-btn accept" onclick="acceptAllCookies()">Accept All</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- GDPR-Compliant Consent & Analytics Management -->
+    <script>
+      function getCookieConsent() {
+        try {
+          var consent = localStorage.getItem('gorocco_cookie_consent');
+          var consentDate = localStorage.getItem('gorocco_cookie_consent_date');
+          if (!consent || !consentDate) return null;
+          var expiryDate = new Date(consentDate);
+          expiryDate.setMonth(expiryDate.getMonth() + 12);
+          if (new Date() > expiryDate) {
+            localStorage.removeItem('gorocco_cookie_consent');
+            localStorage.removeItem('gorocco_cookie_consent_date');
+            return null;
+          }
+          return JSON.parse(consent);
+        } catch (e) { return null; }
+      }
+
+      function setCookieConsent(value) {
+        localStorage.setItem('gorocco_cookie_consent', JSON.stringify(value));
+        localStorage.setItem('gorocco_cookie_consent_date', new Date().toISOString());
+      }
+
+      function acceptAllCookies() {
+        setCookieConsent({ essential: true, analytics: true, functionality: true });
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        loadAnalytics();
+        hideCookieBanner();
+      }
+
+      function rejectOptionalCookies() {
+        setCookieConsent({ essential: true, analytics: false, functionality: false });
+        gtag('consent', 'update', { 'analytics_storage': 'denied' });
+        hideCookieBanner();
+      }
+
+      function hideCookieBanner() {
+        document.getElementById('cookieBanner').classList.remove('active');
+      }
+
+      function showCookieBanner() {
+        if (!getCookieConsent()) {
+          document.getElementById('cookieBanner').classList.add('active');
+        }
+      }
+
+      function loadAnalytics() {
+        var consent = getCookieConsent();
+        if (!consent || !consent.analytics) return;
+        if (!document.getElementById('cf-beacon-script')) {
+          var cf = document.createElement('script');
+          cf.id = 'cf-beacon-script';
+          cf.defer = true;
+          cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+          cf.setAttribute('data-cf-beacon', '{"token": "644d34331b7b4af0beacf23a746bb948"}');
+          document.body.appendChild(cf);
+        }
+        if (!window.clarity) {
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "vd24wvz3m1");
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        showCookieBanner();
+        var consent = getCookieConsent();
+        if (consent && consent.analytics) {
+          gtag('consent', 'update', { 'analytics_storage': 'granted' });
+          loadAnalytics();
+        }
+      });
+    </script>
+    <script src="/attribution.js?v=20261216"></script>
+    <script src="/site.js?v=20261219" defer></script>
+  </body>
+</html>

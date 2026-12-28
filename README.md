@@ -32,7 +32,9 @@ Product facts come from the main repo (`GoRoccoV5`): `provider-portal/`, `servic
 ```
 Website/
 ├── index.html              # Home (uses index.css)
-├── providers.html          # For Providers: Go Rocco Business, makers, venues, ethos
+├── providers.html          # For Providers: Go Rocco Business, ethos (old #makers / #venues links still land here)
+├── makers.html             # For Makers: selling in the shop
+├── venues.html             # For Venues: claiming a dog-friendly place, Walk & Brew
 ├── pricing.html            # Free for owners; Business Free/Pro; fees
 ├── about.html · roadmap.html · blog.html · careers.html · press.html
 ├── cookies.html · data-policy.html
