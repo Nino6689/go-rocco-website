@@ -186,7 +186,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="index.css?v=20261219" />
+    <link rel="stylesheet" href="index.css?v=20261228" />
   </head>
   <body>
     <script>history.scrollRestoration = 'manual'; window.scrollTo(0, 0);</script>
@@ -892,6 +892,19 @@
         </div>
       </section>
 
+      <!-- The game. The clip only loads when the section comes near, and stays a still picture for reduced motion. -->
+      <section class="play" id="play">
+        <video class="play-bg" id="playVideo" muted loop playsinline preload="none" poster="dash/play.jpg" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+          <source src="dash/play.mp4" type="video/mp4" />
+        </video>
+        <div class="play-inner">
+          <span class="section-label">Go Rocco Dash</span>
+          <h2>Too wet for a walk? Take Rocco for a run.</h2>
+          <p>Our free game. Seven places, from the show ring to the Grand Final. Nothing to download and no sign-up.</p>
+          <a href="dash/" class="btn-white">Play now</a>
+        </div>
+      </section>
+
       <section class="sec sec-dark" id="safety">
         <div class="wrap safety-layout">
           <div class="safety-text">
@@ -1004,6 +1017,7 @@
             <li><a href="providers.html">For Providers</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="roadmap.html">Roadmap</a></li>
+            <li><a href="/dash/">Go Rocco Dash, the game</a></li>
             <li><a href="index.html#download">Download</a></li>
           </ul>
         </div>
@@ -1076,6 +1090,16 @@
       })
     </script>
 
+    <script>
+      (function () {
+        var clip = document.getElementById('playVideo')
+        if (!clip || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+        new IntersectionObserver(function (seen) {
+          if (seen[0].isIntersecting) clip.play().catch(function () {})
+          else clip.pause()
+        }, { rootMargin: '200px' }).observe(clip)
+      })()
+    </script>
     <script>
       const navbar = document.getElementById('navbar')
       window.addEventListener('scroll', () => {

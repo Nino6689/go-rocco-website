@@ -764,6 +764,72 @@ footer {
   color: #fff;
 }
 
+/* The game band: the clip fills it, the words sit on the dark side. */
+.play {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: min(620px, 86vh);
+  padding: 5rem var(--gutter);
+  overflow: hidden;
+  background: var(--ink-deep);
+  color: #fff;
+}
+
+.play-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.play::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(12, 18, 30, 0.86) 0%, rgba(12, 18, 30, 0.62) 38%, rgba(12, 18, 30, 0) 72%);
+}
+
+.play-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+.play-inner > * {
+  max-width: 30rem;
+}
+
+.play h2 {
+  color: #fff;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.1;
+}
+
+.play p {
+  margin: 1rem 0 1.75rem;
+  font-size: 1.125rem;
+}
+
+.play .section-label {
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .play {
+    align-items: flex-end;
+    min-height: 560px;
+    padding: 3rem var(--gutter);
+  }
+
+  .play::after {
+    background: linear-gradient(0deg, rgba(12, 18, 30, 0.92) 0%, rgba(12, 18, 30, 0.72) 45%, rgba(12, 18, 30, 0) 85%);
+  }
+}
+
 .wrap {
   max-width: var(--maxw);
   margin: 0 auto;
