@@ -1,0 +1,11 @@
+# Addresses without .html work too: go-rocco.com/venues shows venues.html.
+# films/ has its own .htaccess (password); keep both when deploying.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+RewriteRule ^blog/?$ /blog.html [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+[^/])$ $1.html [L]
