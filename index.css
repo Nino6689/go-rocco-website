@@ -818,6 +818,19 @@ footer {
   color: #fff;
 }
 
+.play .store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.play .store-badges img {
+  display: block;
+  width: auto;
+  height: 44px;
+}
+
 @media (max-width: 640px) {
   .play {
     align-items: flex-end;
