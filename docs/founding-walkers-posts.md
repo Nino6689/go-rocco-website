@@ -57,7 +57,7 @@ Link in bio → go-rocco.com/walkers · or DM "walker" 📩
 
 ## Reply template when someone comments "walker"
 
-Hi [name]! Thanks — here's the page with everything on it: https://go-rocco.com/walkers.html. If you're up for it, email support@go-rocco.com (the button on the page fills the email in) or just reply here with your name, business, area and iPhone/Android and I'll get you set up. We do a 15-minute call to bring your clients over, then you're walking on it the same week. Once you have the app, Settings → Tester programme → code WALKERS opens your tester hub.
+Hi [name]! Thanks — here's the page with everything on it: https://go-rocco.com/walkers.html. If you're up for it, email support@go-rocco.com (the button on the page fills the email in) or just reply here with your name, business, area and iPhone/Android and I'll get you set up. We do a 15-minute call to bring your clients over, then you're walking on it the same week. In the app, More → Report a problem (or a shake of the phone) reaches us straight away.
 
 ## Onboarding checklist (ours, per walker)
 
@@ -66,5 +66,5 @@ Hi [name]! Thanks — here's the page with everything on it: https://go-rocco.co
 3. Grant Pro: admin `POST /api/v1/admin/business/<businessId>/comp-pro {"days": 183, "reason": "founding walker"}`.
 4. Add them to the Founding Walkers WhatsApp group.
 5. On the call: create the business from the app (three steps), paste their client list, set up regulars, send the first client link together.
-6. Cohort: they enter code WALKERS under Settings → Tester programme (cohort `founding-walkers`; the app allows 40 so nobody is turned away at the door, we recruit 20; open until 31 Mar 2027).
+6. Feedback: in Go Rocco Business it is More → Report a problem, or a shake of the phone. The code WALKERS (cohort `founding-walkers`, 40 places, open until 31 Mar 2027) only works in the Go Rocco app for dog owners, under Settings → Tester programme; walkers don't need it.
 7. Monthly call: first Thursday, 30 minutes, video. Notes → the build list.
